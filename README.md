@@ -85,7 +85,7 @@ Inspired by the Form a Story project from Codecademy.
 
 ---
 
-**Author:** YOUR-NAME
+**Author:** Lydia L
 
 **Project:** Form a Story
 
